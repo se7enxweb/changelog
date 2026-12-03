@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/changelog",
+    "description": "Exponential / eZ Publish 4 - Datatype Providing Storage of A Edit Changelog Text Field in Editor",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/changelog",
+    "authors": [
+        {
+            "name": "brookinsconsulting",
+            "homepage": "https://github.com/brookinsconsulting",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/changelog/issues",
+        "source": "https://github.com/se7enxweb/changelog"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "changelog",
+        "exponential-extension-name": "changelog",
+        "ezpublish-legacy-extension-name": "changelog"
+    }
+}

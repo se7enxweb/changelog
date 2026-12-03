@@ -5,7 +5,8 @@ class changelogInfo
     {
         return array(
             'Name' => "changelog",
-            'Version' => "",
+            'Version' => "0.0.0.1",
+            'Official status' => "Approved",
             'Copyright' => "Copyright (C) 2006-2007 SCK-CEN, 2008-2009 Kristof Coomans",
             'License' => "GNU General Public License v2.0"
         );
